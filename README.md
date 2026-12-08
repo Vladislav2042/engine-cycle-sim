@@ -1,5 +1,7 @@
 # Engine Cycle Simulator
 
+**English** | [Русский](README.ru.md)
+
 Thermodynamic cycle analysis of an air-breathing jet engine in Python: a complete turbojet/turbofan
 cycle with cooled turbines, plus a **MIPCC** variant (mass injection pre-compressor cooling) that is
 relevant to high-speed air-breathing propulsion.
